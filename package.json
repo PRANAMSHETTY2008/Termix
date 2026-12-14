@@ -1,0 +1,30 @@
+{
+  "name": "termix",
+  "version": "1.0.0",
+  "description": "An AI-powered terminal coding agent",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "chalk": "^6.0.1",
+    "commander": "^15.1.0",
+    "dotenv": "^18.0.10",
+    "openai": "^7.74.0"
+  },
+  "bin": {
+    "termix": "./dist/index.js"
+  }
+}
